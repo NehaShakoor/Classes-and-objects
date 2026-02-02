@@ -7,16 +7,7 @@ using namespace std;
 // declare a class
 class Wall {
   private:
-    double length;
-    double height;
 
-  public:
-    // parameterized constructor to initialize variables
-    Wall(double len, double hgt) {
-      length = len;
-      height = hgt;
-    }
-    
     Wall(){
     	length = height = 0;
 	}
@@ -36,4 +27,5 @@ int main() {
 
   return 0;
 }
+
 
